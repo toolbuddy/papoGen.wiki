@@ -2,10 +2,12 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
+* `0.0.15`: Add "`card`" format as new input template, both support in JSON/YAML.
+
 * `0.0.14`: Add **YAML** format script support, which include all features(e.g. JSON have) below (JSON,YAML).
 
 * `0.0.13`: Enable using command to generate **several** script template by one time(JSON).
 
 * `0.0.12`: Enable using command to generate script template one by one(JSON).
 
-* `0.0.11`: First Stable release.
+* `0.0.11`: First Stable release. (Support `code`,`formula`,`hyper`,`image`,`list`,`table`,`text` as input template type.)
