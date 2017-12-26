@@ -2,6 +2,8 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
+* `0.0.16`: Fix format error(additional comma) in `main.js` for *macOS*, and some code refactor.
+
 * `0.0.15`: Add "`card`" format as new input template, both support in JSON/YAML.
 
 * `0.0.14`: Add **YAML** format script support, which include all features(e.g. JSON have) below (JSON,YAML).
