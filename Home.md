@@ -2,7 +2,9 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
-* `0.0.17`: Add markdown support(different with JSON/YAML), generate directly from markdown format.
+* `0.0.18`(test): Enable markdown files using local image resources(using same copy mechanism in json/yaml...)
+
+* `0.0.17`(test): Add markdown support(different with JSON/YAML), generate directly from markdown format.
 
 * `0.0.16`: Fix format error(additional comma) in `main.js` for *macOS*, and some code refactor.
 
