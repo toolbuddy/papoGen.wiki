@@ -2,6 +2,10 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
+* `0.1.0`: Enable "back to top" button on generated page.
+
+---
+
 * `0.0.18`(test): Enable markdown files using local image resources(using same copy mechanism in json/yaml...)
 
 * `0.0.17`(test): Add markdown support(different with JSON/YAML), generate directly from markdown format.
