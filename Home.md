@@ -2,6 +2,8 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
+* `0.1.2`: Fix the **`MathJax`** library request type.(From *`http`* to *`https`*)
+
 * `0.1.1`: Enable **`MathJax`** support!
 
 * `0.1.0`: Enable "back to top" button on generated page, and update papercss lib. Feel to check: https://toolbuddy.github.io/papoGen/md/
