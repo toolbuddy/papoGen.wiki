@@ -2,6 +2,8 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
+* `0.1.3`: Add **Table of Content(e.g. `TOC`)** support !
+
 * `0.1.2`: Fix the **`MathJax`** library request type.(From *`http`* to *`https`*)
 
 * `0.1.1`: Enable **`MathJax`** support!
