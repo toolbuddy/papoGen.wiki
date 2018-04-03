@@ -2,6 +2,10 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
+* `0.2.1`: Fix the bugs of TOC.
+
+* `0.2.0`: Enable `h1~h3` tags to generate TOC.
+
 * `0.1.4`: Set `markdown` as **recommended** template to generate html, also modify README.
 
 * `0.1.3`: Add **Table of Content(e.g. `TOC`)** support !
