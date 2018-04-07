@@ -2,6 +2,8 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
+* `0.2.2`: Enable h1~h6 chinese support (Currently for Markdown only).
+
 * `0.2.1`: Fix the bugs of TOC.
 
 * `0.2.0`: Enable `h1~h3` tags to generate TOC.
