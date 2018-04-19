@@ -2,6 +2,8 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
+* `0.2.3`: Make a new argument `--theme` for specifying css theme. (But currently only support `papercss`)
+
 * `0.2.2`: Enable h1~h6 chinese support (Currently for Markdown only).
 
 * `0.2.1`: Fix the bugs of TOC.
