@@ -2,6 +2,15 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
+* `0.3.0`: Build API for library usage. Now can use the code below to utilize `papoGen`!
+```js
+#! /usr/bin/env node
+const papogen = require('../main');
+
+// use papogen api 
+papogen.gen_api("md_doc","../test/md","papoGen","./out","md","paper.min");
+```
+
 * `0.2.3`: Make a new argument `--theme` for specifying css theme. (But currently only support `papercss`)
 
 * `0.2.2`: Enable h1~h6 chinese support (Currently for Markdown only).
