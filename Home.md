@@ -2,10 +2,10 @@ Welcome to the papoGen wiki!
 
 # Changelog
 
-* `0.3.0`: Build API for library usage. Now can use the code below to utilize `papoGen`!
+* `0.3.0`: Build API for library usage. Now can use the code below to utilize `papoGen`! 
 ```js
 #! /usr/bin/env node
-const papogen = require('../main');
+const papogen = require('papogen');
 
 // use papogen api 
 papogen.gen_api("md_doc","../test/md","papoGen","./out","md","paper.min");
