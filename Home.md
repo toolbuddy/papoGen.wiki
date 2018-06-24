@@ -1,6 +1,6 @@
-Welcome to the papoGen wiki!
+Welcome to the papoGen Wiki!
 
-# Changelog
+# CHANGELOG
 
 * `0.3.0`: Build API for library usage. Now can use the code below to utilize `papoGen`! 
 ```js
