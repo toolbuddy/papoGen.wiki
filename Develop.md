@@ -2,20 +2,20 @@
 
 # 關於本專案資料夾配置
 
-* `design`
-    * 放置 papogen 的設計圖、 workflow
-* `dev`
-    * 腳本測試檔案與設計放置於此
-* `docs`
-    * 產生出來的格式可以放在這邊，主要為展示 papoGen 的產生結果所用
-    * 裡頭可以看到每個資料夾，都是特定格式的產生結果的 demo
-* `example`
-    * 主要介紹如何使用 papoGen
-* `lib`
-    * 核心程式碼位置
-* `res`
-    * 裝 README, WIKI 需要用的圖檔資源，主要為展示用途
-* `test`
-    * `docs` 的來源，用來產生文檔網頁，以及配合 `dev` 當中的測試腳本做使用
+* `design/`
+    * 放置 *papoGen* 的設計圖、workflow
+* `dev/`
+    * 儲存腳本測試檔案與設計。
+* `docs/`
+    * 儲存由指定格式所產生出來的結果，主要為展示 *papoGen* 的生成結果所用。
+    * 按照每一個格式做分類來儲存生成結果。
+* `example/`
+    * 主要介紹如何使用 *papoGen*
+* `lib/`
+    * 核心程式碼
+* `res/`
+    * 儲存 `README.md`, WIKI 需要用的圖檔資源，主要為展示用途
+* `test/`
+    * `docs` 的來源，用來產生文檔網頁，以及配合 `dev/` 當中的測試腳本做使用
 
-> 所以除了 `lib` 之外，其餘的資料夾都會在 `.npmignore` 當中（不需要被 publish）
+> 所以除了 `lib/` 之外，其餘的資料夾都會在 `.npmignore` 當中（不需要被 publish）
