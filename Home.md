@@ -12,9 +12,10 @@ papogen.gen_api("md_doc","../test/md","papoGen","./out","md","paper");
 ```
 
 And command mode `--theme`:
-1. `paper`
-2. `papogen` (WIP)
-
+```
+1. paper
+2. papogen (WIP)
+```
 * `0.2.3`: Make a new argument `--theme` for specifying css theme. (But currently only support `papercss`)
 
 * `0.2.2`: Enable h1~h6 chinese support (Currently for Markdown only).
