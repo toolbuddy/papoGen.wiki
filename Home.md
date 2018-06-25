@@ -8,8 +8,12 @@ Welcome to the papoGen Wiki!
 const papogen = require('papogen');
 
 // use papogen api 
-papogen.gen_api("md_doc","../test/md","papoGen","./out","md","paper.min");
+papogen.gen_api("md_doc","../test/md","papoGen","./out","md","paper");
 ```
+
+And command mode `--theme`:
+1. `paper`
+2. `papogen` (WIP)
 
 * `0.2.3`: Make a new argument `--theme` for specifying css theme. (But currently only support `papercss`)
 
