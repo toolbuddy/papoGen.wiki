@@ -3,7 +3,7 @@ This theme is going to use *papoGen.css* as UI theme to build some useful templa
 ---
 ## About *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* in *papoGen*
 
-Different from other themes, *papoGen.css* has defined lots of *attributes* (e.g., *types*, *variations*, etc.) in each component. For simply using, we use a key called `attr` under each `content` to support our *attributes* aforementioned.
+Different from other themes, *papoGen.css* has defined lots of *attributes* (e.g., *types*, *variations*, etc.) in each component. For simply using, we use a key called `attr` under each `content` to support our *attributes* aforementioned. Notice that even you don't want to use any *attributes* we supported, you also need to add a key `attr` and defined is as empty object, like `attr: {}`.
 
 ```json
 {
@@ -11,11 +11,11 @@ Different from other themes, *papoGen.css* has defined lots of *attributes* (e.g
     "content": [{
         "type": "TYPE",
         "attr": {
-            "//": "Attributes are used here!"
+            "//": "Attributes are used here!",
             "//": "To know how to use each attribute, please follow our definition."
         },
         "data": [{
-            "//": "Content shows here!"
+            "//": "Content shows here!",
             "//": "To know how to show the content in each component, please follow our definition."
         }]
     }]
@@ -48,17 +48,38 @@ Currently, we **only support the following attributes** of each *element* from *
 ### Divider
 
 * **Attributes** (Defined under key `attr`)
-    | Attributes | Key | Type of Value |
-    |---|---|---|
-    | Cleared | `cleared` | BOOLEAN |
-    | Compact | `compact` | BOOLEAN |
-    | Inverted | `inverted` | BOOLEAN |
-    | Section | `section` | BOOLEAN |
+    | Attributes | Key | Type of Value | Value |
+    |---|---|---|---|
+    | Cleared | `cleared` | BOOLEAN | `true` / `false`| 
+    | Compact | `compact` | BOOLEAN | `true` / `false`|
+    | Inverted | `inverted` | BOOLEAN | `true` / `false`|
+    | Section | `section` | BOOLEAN | `true` / `false`|
 
 * **Data** (Defined under key `data`)
     | Data | Key | Type of Value |
-    |---|---|---|
-    | Divider Content | none | STRING |
+    |---|---|---|---|
+    | Divider Content | None | STRING | String |
+
+### Header
+
+* **Attributes** (Defined under key `attr`)
+    | Attributes | Key | Type of Value |
+    |---|---|---|---|
+    | Aligned | `aligned` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+    | Block | `block` | BOOLEAN | `true` / `false` |
+    | Color | `color` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+    | Divided | `divided` | BOOLEAN | `true` / false |
+    | Floated | `floated` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+    | Icon | `icon` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+    | Image | `img` | STRING | An URL of image |
+    | Inverted | `inverted` | BOOLEAN | `true` / `false` |
+    | Size | `size` | STRING | `h1` ~ `h6` |
+    | Subheader | `sub` | STRING | String |
+
+* **Data** (Defined under key `data`)
+    | Data | Key | Type of Value |
+    |---|---|---|---|
+    | Header Content | none | STRING |
 
 ---
 ## Displays
