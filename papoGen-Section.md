@@ -1,4 +1,4 @@
-## Definition
+A section is used to display the content in a block
 
 * **Type**: `type: "section"`
 * **Attributes** (Defined under key `attr`)
