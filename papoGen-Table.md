@@ -1,3 +1,5 @@
+A table is used to show content in a table format
+
 * **Type**: `type: "table"`
 * **Attributes** (Defined under key `attr`)
 
