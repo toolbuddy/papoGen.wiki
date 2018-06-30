@@ -1,3 +1,5 @@
+## Definition
+
 * **Types**: `type: "icon"`
 * **Attributes** (Defined under key `attr`)
 
