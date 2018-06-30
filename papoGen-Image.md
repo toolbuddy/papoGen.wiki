@@ -1,4 +1,4 @@
-## Definition
+An image is used to show the figure
 
 * **Type**: `type: "image"`
 * **Attributes** (Defined under key `attr`)
