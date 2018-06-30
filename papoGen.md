@@ -57,13 +57,11 @@ Currently, we **only support the following attributes** of each *element* from *
     | Inverted | `inverted` | BOOLEAN | `true` / `false`|
     | Section | `section` | BOOLEAN | `true` / `false`|
 
-
 * **Data** (Defined under key `data`)
 
     | Data | Key | Type of Value | Value |
     |---|---|---|---|
     | Divider Content | None | STRING | String |
-
 
 ### Header
 
@@ -82,7 +80,6 @@ Currently, we **only support the following attributes** of each *element* from *
     | Inverted | `inverted` | BOOLEAN | `true` / `false` |
     | Size | `size` | STRING | `h1` ~ `h6` |
     | Subheader | `sub` | STRING | String |
-
 
 * **Data** (Defined under key `data`)
 
@@ -105,9 +102,49 @@ Currently, we **only support the following attributes** of each *element* from *
 
 ### Image
 
+* **Types**: `type: "image"`
+* **Attributes** (Defined under key `attr`)
+
+    | Attributes | Key | Type of Value | Value |
+    |---|---|---|---|
+    | Avatar | `avatar` | BOOLEAN | `true` / `false` |
+    | Centered | `centered` | BOOLEAN | `true` / `false` |
+    | Floated | `floated` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+    | Fluid | `fluid` | BOOLEAN | `true` / `false` |
+    | Inline | `inline` | BOOLEAN | `true` / `false` |
+    | Rounded | ``rounded | BOOLEAN | `true` / `false` |
+    | Size | `size` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+
+* **Data**
+
+    | Data | Key | Type of Value | Value |
+    |---|---|---|---|
+    | Image URL | `url` | STRING | URL |
 
 ### List
 
+* **Types**: `type: "list"`
+* **Attributes** (Defined under key `attr`)
+
+    | Attributes | Key | Type of Value | Value |
+    |---|---|---|---|
+    | Bulleted | `bulleted` | BOOLEAN | `true` / `false` |
+    | Celled | `celled` | BOOLEAN | `true` / `false` |
+    | Divided | `divided` | BOOLEAN | `true` / `false` |
+    | Horizontal | `horizontal` | BOOLEAN | `true` / `false` |
+    | Inverted | `inverted` | BOOLEAN | `true` / `false` |
+    | Ordered | `ordered` | BOOLEAN | `true` / `false` |
+    | Relaxed | `relaxed` | BOOLEAN | `true` / `false` |
+    | Selectable | `selectable` | BOOLEAN | `true` / `false` |
+    | Size | `size` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+
+* **Data**
+
+    | Data | Key | Type of Value | Value |
+    |---|---|---|---|
+    | List Content | `name` | STRING | String |
+    | List Detail | `detail` | STRING | String |
+    | Nested List | `items` | OBJECT ARRAY | Each object can contain `name`, `detail`, and even `items` |
 
 ### Section
 
@@ -125,7 +162,6 @@ Currently, we **only support the following attributes** of each *element* from *
     | Inverted | `inverted` | BOOLEAN | `true` / `false` |
     | Padded | `padded` | BOOLEAN | `true` / `false` |
     | Raised | `raised` | BOOLEAN | `true` / `false` |
-
 
 * **Data** (Defined under key `data`)
 
