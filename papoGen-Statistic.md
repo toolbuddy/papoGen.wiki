@@ -13,7 +13,7 @@
 
     | Data | Key | Type of Value | Value |
     |---|---|---|---|
-    | Section Icon | `value.icon` | STRING | String |
-    | Section Image | `value.image` | STRING | String |
-    | Section Lable | `label` | STRING | String |
-    | Section Co   | `value` | STRING | String |
+    | Statistic Lable | `label` | STRING | String |
+    | Statistic Content  | `value.content` | STRING | String |
+    | Statistic Icon | `value.icon` | STRING | String |
+    | Statistic Image | `value.image` | STRING | String |
