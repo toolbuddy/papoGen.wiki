@@ -1,6 +1,6 @@
 ## Definition
 
-* **Types**: `type: "icon"`
+* **Type**: `type: "icon"`
 * **Attributes** (Defined under key `attr`)
 
     | Attributes | Key | Type of Value | Value |
