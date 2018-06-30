@@ -1,4 +1,4 @@
-Currently, we **only support the following attributes** of each *element* from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. We will soon support all of them from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. You can refer to our [wiki](https://github.com/toolbuddy/papoGen.css/wiki)* to have more detail.
+Currently, we **only support the following attributes** of each *element* from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. We will soon support all of them from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. You can refer to our [wiki](https://github.com/toolbuddy/papoGen.css/wiki) to have more detail.
 
 * *Elements*: Each component are defined in `lib/template/papogen/components/`.
     * *[Divider](https://github.com/toolbuddy/papoGen/wiki/papoGen-divider)* - A *divider* is used to separate the content into two parts
