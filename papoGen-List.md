@@ -1,4 +1,4 @@
-## Definition
+A list is used to show the content by the list
 
 * **Type**: `type: "list"`
 * **Attributes** (Defined under key `attr`)
