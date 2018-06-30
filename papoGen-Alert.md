@@ -1,3 +1,5 @@
+An alert is used to show some notes of near content
+
 * **Type**: `type: "alert"`
 * **Attributes** (Defined under key `attr`)
 
