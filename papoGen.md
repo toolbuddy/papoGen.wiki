@@ -47,8 +47,18 @@ Currently, we **only support the following attributes** of each *element* from *
 
 ### Divider
 
+* **Attributes** (Defined under key `attr`)
+    | Attributes | Key | Type of Value |
+    |---|---|---|
+    | Cleared | `cleared` | BOOLEAN |
+    | Compact | `compact` | BOOLEAN |
+    | Inverted | `inverted` | BOOLEAN |
+    | Section | `section` | BOOLEAN |
 
-
+* **Data** (Defined under key `data`)
+    | Data | Key | Type of Value |
+    |---|---|---|
+    | Divider Content | none | STRING |
 
 ---
 ## Displays
