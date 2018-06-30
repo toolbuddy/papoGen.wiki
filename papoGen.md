@@ -34,11 +34,11 @@ Currently, we **only support the following components** from *[papoGen.css](http
         * *Image* - An *image* is used to show the figure
         * *List* - A *list* is used to show the content by the list
         * *Section* - A *section* is used to display the content in a block
-    * *Displays*
-        * *Alert* - An *alert* is used to show some notes of near content
-        * *Table* - A *table* is used to show content in a table format
-        * *Timeline* - A *timeline* is used to show the time-ordered content
-        * *Statistic* - A *statistic* is used to display the content in a simply way
+    * *[Displays](https://github.com/toolbuddy/papoGen/wiki/papoGen-Displays)*
+        * *[Alert](https://github.com/toolbuddy/papoGen/wiki/papoGen-Alert)* - An *alert* is used to show some notes of near content
+        * *[Table](https://github.com/toolbuddy/papoGen/wiki/papoGen-Table)* - A *table* is used to show content in a table format
+        * *[Timeline](https://github.com/toolbuddy/papoGen/wiki/papoGen-Timeline)* - A *timeline* is used to show the time-ordered content
+        * *[Statistic](https://github.com/toolbuddy/papoGen/wiki/papoGen-Statistic)* - A *statistic* is used to display the content in a simply way
 
 ---
 ## Elements
