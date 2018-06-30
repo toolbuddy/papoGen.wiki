@@ -1,3 +1,5 @@
+## Definition
+
 * **Types**: `type: "image"`
 * **Attributes** (Defined under key `attr`)
 
