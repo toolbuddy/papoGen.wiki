@@ -3,7 +3,7 @@ This theme is going to use *papoGen.css* as UI theme to build some useful templa
 ---
 ## About *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* in *papoGen*
 
-Different from other themes, *papoGen.css* has defined lots of *attributes* (e.g., *types*, *variations*, etc.) in each component. For simply using, we use a key called `attr` under each `content` to support our *attributes* aforementioned. Notice that even you don't want to use any *attributes* we supported, you also need to add a key `attr` and defined is as empty object, like `attr: {}`.
+Different from other themes, *papoGen.css* has defined lots of *attributes* (e.g., *types*, *variations*, etc.) in each component. For simply using, we use a key called `attr` under each `content` to support our *attributes* aforementioned. Notice that even you don't want to use any *attributes* we supported, you also need to add a key `attr` and defined it as an empty object, like `attr: {}`.
 
 ```json
 {
@@ -43,7 +43,7 @@ Currently, we **only support the following components** from *[papoGen.css](http
 ---
 ## Elements
 
-Currently, we **only support the following attributes** of each *element* from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. We will soon support all of them from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*.
+Currently, we **only support the following attributes** of each *element* from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. We will soon support all of them from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. You can refer to our [wiki](https://github.com/toolbuddy/papoGen.css/wiki)* to have more detail.
 
 ### Divider
 
@@ -56,17 +56,19 @@ Currently, we **only support the following attributes** of each *element* from *
     | Inverted | `inverted` | BOOLEAN | `true` / `false`|
     | Section | `section` | BOOLEAN | `true` / `false`|
 
+
 * **Data** (Defined under key `data`)
 
-    | Data | Key | Type of Value |
+    | Data | Key | Type of Value | Value |
     |---|---|---|---|
     | Divider Content | None | STRING | String |
+
 
 ### Header
 
 * **Attributes** (Defined under key `attr`)
 
-    | Attributes | Key | Type of Value |
+    | Attributes | Key | Type of Value | Value |
     |---|---|---|---|
     | Aligned | `aligned` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
     | Block | `block` | BOOLEAN | `true` / `false` |
@@ -79,13 +81,47 @@ Currently, we **only support the following attributes** of each *element* from *
     | Size | `size` | STRING | `h1` ~ `h6` |
     | Subheader | `sub` | STRING | String |
 
+
 * **Data** (Defined under key `data`)
 
-    | Data | Key | Type of Value |
+    | Data | Key | Type of Value | Value |
     |---|---|---|---|
-    | Header Content | none | STRING |
+    | Header Content | none | STRING | String |
+
+### Icon
+
+
+### Image
+
+
+### List
+
+
+### Section
+
+* **Attributes** (Defined under key `attr`)
+
+    | Attributes | Key | Type of Value | Value |
+    |---|---|---|---|
+    | Aligned | `aligned` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+    | Basic | `basic` | BOOLEAN | `true` / `false` |
+    | Cleared | `cleared` | BOOLEAN | `true` / `false` |
+    | Color | `color` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+    | Compact | `compact` | BOOLEAN | `true` / `false` |
+    | Floated | `floated` | BOOLEAN | `true` / `false` |
+    | Inverted | `inverted` | BOOLEAN | `true` / `false` |
+    | Padded | `padded` | BOOLEAN | `true` / `false` |
+    | Raised | `raised` | BOOLEAN | `true` / `false` |
+
+
+* **Data** (Defined under key `data`)
+
+    | Data | Key | Type of Value | Value |
+    |---|---|---|---|
+    | Section Content | none | STRING | String |
 
 ---
 ## Displays
 
-Currently, we **only support the following attributes** of each *display* from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*.
+Currently, we **only support the following attributes** of each *display* from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. We will soon support all of them from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. You can refer to our [wiki](https://github.com/toolbuddy/papoGen.css/wiki)* to have more detail.
+
