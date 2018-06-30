@@ -1,6 +1,6 @@
 ## Definition
 
-* **Types**: `type: "list"`
+* **Type**: `type: "list"`
 * **Attributes** (Defined under key `attr`)
 
     | Attributes | Key | Type of Value | Value |
