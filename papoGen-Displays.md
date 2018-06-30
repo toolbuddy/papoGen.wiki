@@ -2,6 +2,6 @@ Currently, we **only support the following attributes** of each *element* from *
 
 * *Displays*: Each component are defined in `lib/template/papogen/components/
     * *[Alert](https://github.com/toolbuddy/papoGen/wiki/papoGen-Alert)* - An *alert* is used to show some notes of near content
+    * *[Statistic](https://github.com/toolbuddy/papoGen/wiki/papoGen-Statistic)* - A *statistic* is used to display the content in a simple way
     * *[Table](https://github.com/toolbuddy/papoGen/wiki/papoGen-Table)* - A *table* is used to show content in a table format
     * *[Timeline](https://github.com/toolbuddy/papoGen/wiki/papoGen-Timeline)* - A *timeline* is used to show the time-ordered content
-    * *[Statistic](https://github.com/toolbuddy/papoGen/wiki/papoGen-Statistic)* - A *statistic* is used to display the content in a simply way
