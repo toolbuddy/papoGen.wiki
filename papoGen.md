@@ -3,7 +3,24 @@ This theme is going to use *papoGen.css* as UI theme to build some useful templa
 ---
 ## About *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* in *papoGen*
 
-Different from other themes, *papoGen.css* has defined lots of *attributes* (e.g., *types*, *variations*, etc.) in each component. For simply using, we use a key called `attr` under each `content` to support our *attributes* aforementioned. 
+Different from other themes, *papoGen.css* has defined lots of *attributes* (e.g., *types*, *variations*, etc.) in each component. For simply using, we use a key called `attr` under each `content` to support our *attributes* aforementioned.
+
+```json
+{
+    "title": "TITLE",
+    "content": [{
+        "type": "TYPE",
+        "attr": {
+            /* Attributes are used here! */
+            // To know how to use each attribute, please follow our definition.
+        },
+        "data": [{
+            /* Content are show here! */
+            // To know how to show the content in each component, please follow our definition.
+        }]
+    }]
+}
+```
 
 Notice that we haven't every kind of *attributes* defined in *papoGen.css*, but we will soon support all of them. To know the *attributes* we currently supported, please refer the following content.
 
@@ -26,7 +43,10 @@ Currently, we **only support the following components** from *[papoGen.css](http
 ---
 ## Elements
 
-Currently, we **only support the following attributes** of each *element* from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*.
+Currently, we **only support the following attributes** of each *element* from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*. We will soon support all of them from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*.
+
+### Divider
+
 
 
 
