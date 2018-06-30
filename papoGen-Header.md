@@ -1,4 +1,4 @@
-## Definition
+A header is used to show the topic of the following content
 
 * **Type**: `type: "header"`
 * **Attributes** (Defined under key `attr`)
