@@ -5,5 +5,7 @@
 * [Introduction](https://github.com/toolbuddy/papoGen/wiki/intro)
     * [Terminology]()
     * [Usage](https://github.com/toolbuddy/papoGen/wiki/usage)
+* [Themes](https://github.com/toolbuddy/papoGen/wiki/theme)
+    * [Paper]
+    * [papoGen](https://github.com/toolbuddy/papoGen/wiki/papogen)
 * [Template](https://github.com/toolbuddy/papoGen/wiki/template)
-    * [papoGen.css](https://github.com/toolbuddy/papoGen/wiki/papogen)
