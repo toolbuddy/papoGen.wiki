@@ -14,5 +14,5 @@
 
     | Data | Key | Type of Value | Value |
     |---|---|---|---|
-    | Section Header | `header` | STRING | String |
-    | Section Content | `content` | STRING | String |
+    | Alert Header | `header` | STRING | String |
+    | Alert Content | `content` | STRING | String |
