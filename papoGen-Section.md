@@ -1,6 +1,6 @@
 ## Definition
 
-* **Types**: `type: "section"`
+* **Type**: `type: "section"`
 * **Attributes** (Defined under key `attr`)
 
     | Attributes | Key | Type of Value | Value |
