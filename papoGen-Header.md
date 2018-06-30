@@ -5,11 +5,11 @@ A header is used to show the topic of the following content
 
     | Attributes | Key | Type of Value | Value |
     |---|---|---|---|
-    | Aligned | `aligned` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+    | Aligned | `aligned` | STRING | `left` / `center` / `right` / `justified` |
     | Block | `block` | BOOLEAN | `true` / `false` |
     | Color | `color` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
     | Divided | `divided` | BOOLEAN | `true` / false |
-    | Floated | `floated` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
+    | Floated | `floated` | STRING | `left` / `right` |
     | Icon | `icon` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
     | Image | `img` | STRING | An URL of image |
     | Inverted | `inverted` | BOOLEAN | `true` / `false` |
