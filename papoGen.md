@@ -48,6 +48,7 @@ Currently, we **only support the following attributes** of each *element* from *
 ### Divider
 
 * **Attributes** (Defined under key `attr`)
+
     | Attributes | Key | Type of Value | Value |
     |---|---|---|---|
     | Cleared | `cleared` | BOOLEAN | `true` / `false`| 
@@ -56,6 +57,7 @@ Currently, we **only support the following attributes** of each *element* from *
     | Section | `section` | BOOLEAN | `true` / `false`|
 
 * **Data** (Defined under key `data`)
+
     | Data | Key | Type of Value |
     |---|---|---|---|
     | Divider Content | None | STRING | String |
@@ -63,6 +65,7 @@ Currently, we **only support the following attributes** of each *element* from *
 ### Header
 
 * **Attributes** (Defined under key `attr`)
+
     | Attributes | Key | Type of Value |
     |---|---|---|---|
     | Aligned | `aligned` | STRING | Defined in *[papoGen.css](https://github.com/toolbuddy/papoGen.css)* |
@@ -77,6 +80,7 @@ Currently, we **only support the following attributes** of each *element* from *
     | Subheader | `sub` | STRING | String |
 
 * **Data** (Defined under key `data`)
+
     | Data | Key | Type of Value |
     |---|---|---|---|
     | Header Content | none | STRING |
