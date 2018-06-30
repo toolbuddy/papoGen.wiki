@@ -2,8 +2,8 @@
     * [CHANGELOG](https://github.com/toolbuddy/papoGen/wiki/changelog)
     * [Workflow](https://github.com/toolbuddy/papoGen/wiki/workflow)
     * [Develope]()
-* Introduction
+* [Introduction](https://github.com/toolbuddy/papoGen/wiki/intro)
     * [Terminology]()
     * [Usage](https://github.com/toolbuddy/papoGen/wiki/usage)
 * [Template](https://github.com/toolbuddy/papoGen/wiki/template)
-    * [papoGen.css](https://github.com/toolbuddy/papoGen/wiki/template/papogen)
+    * [papoGen.css](https://github.com/toolbuddy/papoGen/wiki/papogen)
