@@ -1,4 +1,4 @@
-![](./design/badge.png)
+![](../../design/badge.png)
 
 [![npm version](https://img.shields.io/npm/v/papogen.svg?style=for-the-badge)](https://badge.fury.io/js/papogen)
 [![npm downloads](https://img.shields.io/npm/dm/papogen.svg?style=for-the-badge)](https://www.npmjs.com/package/papogen)
