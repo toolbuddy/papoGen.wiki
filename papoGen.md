@@ -27,7 +27,7 @@ Notice that we haven't every kind of *attributes* defined in *papoGen.css*, but 
 Currently, we **only support the following components** from *[papoGen.css](https://github.com/toolbuddy/papoGen.css)*.
 
 * **Components** - Each component are defined in `lib/template/papogen/components/`.
-    * *Elements*
+    * *[Elements](https://github.com/toolbuddy/papoGen/wiki/papoGen-Elements)*
         * *Divider* - A *divider* is used to separate the content into two parts
         * *Header* - A *header* is used to show the topic of the following content
         * *Icon* - An *icon* is used to indicate the meaning of some concepts
