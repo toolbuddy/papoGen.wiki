@@ -28,12 +28,12 @@ Currently, we **only support the following components** from *[papoGen.css](http
 
 * **Components** - Each component are defined in `lib/template/papogen/components/`.
     * *[Elements](https://github.com/toolbuddy/papoGen/wiki/papoGen-Elements)*
-        * *Divider* - A *divider* is used to separate the content into two parts
-        * *Header* - A *header* is used to show the topic of the following content
-        * *Icon* - An *icon* is used to indicate the meaning of some concepts
-        * *Image* - An *image* is used to show the figure
-        * *List* - A *list* is used to show the content by the list
-        * *Section* - A *section* is used to display the content in a block
+        * *[Divider](https://github.com/toolbuddy/papoGen/wiki/papoGen-divider)* - A *divider* is used to separate the content into two parts
+        * *[Header](https://github.com/toolbuddy/papoGen/wiki/papoGen-header)* - A *header* is used to show the topic of the following content
+        * *[Icon](https://github.com/toolbuddy/papoGen/wiki/papoGen-icon)* - An *icon* is used to indicate the meaning of some concepts
+        * *[Image](https://github.com/toolbuddy/papoGen/wiki/papoGen-image)* - An *image* is used to show the figure
+        * *[List](https://github.com/toolbuddy/papoGen/wiki/papoGen-list)* - A *list* is used to show the content by the list
+        * *[Section](https://github.com/toolbuddy/papoGen/wiki/papoGen-section)* - A *section* is used to display the content in a block
     * *[Displays](https://github.com/toolbuddy/papoGen/wiki/papoGen-Displays)*
         * *[Alert](https://github.com/toolbuddy/papoGen/wiki/papoGen-Alert)* - An *alert* is used to show some notes of near content
         * *[Table](https://github.com/toolbuddy/papoGen/wiki/papoGen-Table)* - A *table* is used to show content in a table format
