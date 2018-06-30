@@ -1,4 +1,4 @@
-* **Types**: `type: "divider"`
+* **Type**: `type: "divider"`
 * **Attributes** (Defined under key `attr`)
 
     | Attributes | Key | Type of Value | Value |
