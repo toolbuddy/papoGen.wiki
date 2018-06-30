@@ -1,3 +1,5 @@
+A timeline is used to show the time-ordered content
+
 * **Type**: `type: "timeline"`
 * **Attributes** (Defined under key `attr`)
 
