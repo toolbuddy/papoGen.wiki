@@ -1,6 +1,6 @@
 ## Definition
 
-* **Types**: `type: "image"`
+* **Type**: `type: "image"`
 * **Attributes** (Defined under key `attr`)
 
     | Attributes | Key | Type of Value | Value |
