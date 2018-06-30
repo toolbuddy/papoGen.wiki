@@ -1,4 +1,4 @@
-## Definition
+An icon is used to indicate the meaning of some concepts
 
 * **Type**: `type: "icon"`
 * **Attributes** (Defined under key `attr`)
