@@ -6,6 +6,6 @@
     * [Terminology]()
     * [Usage](https://github.com/toolbuddy/papoGen/wiki/usage)
 * [Themes](https://github.com/toolbuddy/papoGen/wiki/theme)
-    * [Paper]
+    * [Paper]()
     * [papoGen](https://github.com/toolbuddy/papoGen/wiki/papogen)
 * [Template](https://github.com/toolbuddy/papoGen/wiki/template)
