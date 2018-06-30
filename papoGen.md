@@ -11,12 +11,12 @@ Different from other themes, *papoGen.css* has defined lots of *attributes* (e.g
     "content": [{
         "type": "TYPE",
         "attr": {
-            /* Attributes are used here! */
-            // To know how to use each attribute, please follow our definition.
+            "//": "Attributes are used here!"
+            "//": "To know how to use each attribute, please follow our definition."
         },
         "data": [{
-            /* Content are show here! */
-            // To know how to show the content in each component, please follow our definition.
+            "//": "Content shows here!"
+            "//": "To know how to show the content in each component, please follow our definition."
         }]
     }]
 }
