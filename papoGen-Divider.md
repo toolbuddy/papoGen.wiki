@@ -1,3 +1,5 @@
+A divider is used to separate the content into two parts
+
 * **Type**: `type: "divider"`
 * **Attributes** (Defined under key `attr`)
 
