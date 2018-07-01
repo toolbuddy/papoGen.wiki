@@ -1,3 +1,11 @@
+* `1.0.0`: Enable new feature - our css template: **papogen.css**! With new template - `papogen`.
+
+You can use the command to create the new web page!
+```
+papogen -s <src> -o <out> -t <title> -g json/yaml -m papogen 
+```
+
+---
 
 * `0.3.0`: Build API for library usage. Now can use the code below to utilize `papoGen`! 
 ```js
