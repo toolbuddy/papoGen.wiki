@@ -1,3 +1,5 @@
+* `1.0.4`: Enable papogen `yaml` format support.
+
 * `1.0.0` ~ `1.0.3`: Enable new feature - our css template: **papogen.css**! With new template - `papogen`.
 
 You can use the command to create the new web page!
