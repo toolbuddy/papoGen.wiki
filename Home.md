@@ -25,8 +25,6 @@ Using **paper.css** and **Pug** to generate a static web page in a simple way. I
     » papogen -s test/ -o docs/ -t papoGen -m doc
     ```
 
-> [使用說明 - 中文詳細版本](example/)
-
 ---
 ## Description
 
